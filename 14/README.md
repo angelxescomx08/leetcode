@@ -1,28 +1,32 @@
-14. Longest Common Prefix
-Attempted
-Easy
-Topics
-premium lock icon
-Companies
-Write a function to find the longest common prefix string amongst an array of strings.
+# 14. Prefijo Común más Largo
 
-If there is no common prefix, return an empty string "".
+| Dificultad | Tema | Estado |
+|------------|------|--------|
+| 🟢 Fácil | Cadenas | Intentado |
 
- 
+## Problema
 
-Example 1:
+Escribe una función que encuentre el prefijo común más largo entre un arreglo de cadenas.
 
-Input: strs = ["flower","flow","flight"]
-Output: "fl"
-Example 2:
+Si no existe un prefijo común, retorna una cadena vacía `""`.
 
-Input: strs = ["dog","racecar","car"]
-Output: ""
-Explanation: There is no common prefix among the input strings.
- 
+## Ejemplos
 
-Constraints:
+**Ejemplo 1**
+```
+Entrada: strs = ["flower","flow","flight"]
+Salida:  "fl"
+```
 
-1 <= strs.length <= 200
-0 <= strs[i].length <= 200
-strs[i] consists of only lowercase English letters if it is non-empty.
+**Ejemplo 2**
+```
+Entrada: strs = ["dog","racecar","car"]
+Salida:  ""
+```
+> No existe ningún prefijo común entre las cadenas de entrada.
+
+## Restricciones
+
+- `1 <= strs.length <= 200`
+- `0 <= strs[i].length <= 200`
+- `strs[i]` contiene solo letras minúsculas del inglés (si no está vacío)
